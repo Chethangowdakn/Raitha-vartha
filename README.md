@@ -1,24 +1,49 @@
 # Raitha Varta
 
-Raitha Varta is an Android application built with Kotlin and Android Jetpack libraries.
+Raitha Varta is an Android application built with Kotlin and Android Jetpack libraries. The app uses modern Android architecture and provides a mobile-first experience for users.
 
-## Key features
+## Application details
+- Package name: `com.raithavarta.app`
+- Minimum SDK: `24`
+- Target SDK: `35`
+- Java/Kotlin target: `17`
+- App entry point: `SplashActivity`
+- Main screen: `MainActivity`
+
+## Core features
 - Hilt dependency injection
-- Room local database
-- Retrofit + Moshi networking
-- WorkManager background tasks
-- Glide image loading
+- Room for local persistence
+- Retrofit + Moshi for REST API networking
+- OkHttp logging interceptor
+- WorkManager for background tasks
+- Glide for image loading
 - AndroidX Navigation and Lifecycle components
-- Data binding and view binding
+- View binding and data binding
 
-## Minimum requirements
-- Android SDK 24+
-- Kotlin / Java 17
+## Permissions
+The app may request the following permissions:
+- `INTERNET`
+- `POST_NOTIFICATIONS`
+- `READ_MEDIA_IMAGES`
+- `READ_EXTERNAL_STORAGE`
+- `CAMERA`
 
-## Build
+## Build and run
+From the repository root:
+
 ```bash
-./gradlew assembleDebug
+./gradlew clean assembleDebug
 ```
+
+To install the debug build on a connected device:
+
+```bash
+./gradlew installDebug
+```
+
+## Notes
+- The project is configured as a single-module Android application.
+- This repository is ready for development in Android Studio.
 
 ## License
 This repository is provided as-is.
