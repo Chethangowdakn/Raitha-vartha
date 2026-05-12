@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_item_tip_card.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/item_tip_card.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_bg_empty_state.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/bg_empty_state.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_bg_card_gradient.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/bg_card_gradient.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_ask_expert.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_ask_expert.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_tips.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_tips.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_settings.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/navigation_nav_graph.xml.flat",
+        "source": "com.raithavarta.app-main-64:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.raithavarta.app-main-64:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_activity_splash.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_upload.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_upload.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_tips.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_tips.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_activity_main.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_saved.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_saved.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/color_bottom_nav_selector.xml.flat",
+        "source": "com.raithavarta.app-main-64:/color/bottom_nav_selector.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/xml_data_extraction_rules.xml.flat",
+        "source": "com.raithavarta.app-main-64:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.raithavarta.app-main-64:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_raitha_logo.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_raitha_logo.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_bg_agri_gradient.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/bg_agri_gradient.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_home.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_leaf.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_leaf.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_settings.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_stories.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_stories.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_item_success_story.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/item_success_story.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_bg_crop_image.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/bg_crop_image.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_ask.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_ask.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.raithavarta.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_home.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/drawable_ic_weather_ok.xml.flat",
+        "source": "com.raithavarta.app-main-64:/drawable/ic_weather_ok.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/layout_fragment_saved.xml.flat",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_saved.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-debug-62:/xml_backup_rules.xml.flat",
+        "source": "com.raithavarta.app-main-64:/xml/backup_rules.xml"
+    }
+]

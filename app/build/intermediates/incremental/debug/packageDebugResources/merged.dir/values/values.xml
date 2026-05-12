@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_orange">#F57C00</color>
+    <color name="background_light">#F6FAF4</color>
+    <color name="dark_background">#0D1B12</color>
+    <color name="dark_surface">#16261B</color>
+    <color name="error_red">#B3261E</color>
+    <color name="highlight_yellow">#FFE082</color>
+    <color name="primary_green">#0B6B3A</color>
+    <color name="primary_green_dark">#064D2A</color>
+    <color name="secondary_leaf">#2E7D32</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_variant">#E8F2E5</color>
+    <color name="text_primary">#102315</color>
+    <color name="text_secondary">#43564A</color>
+    <string name="about_app">About App</string>
+    <string name="about_text">Raitha-Varta turns long advisories into clear, actionable farming cards with offline access.</string>
+    <string name="all">All</string>
+    <string name="analyze_disease">Analyze Disease</string>
+    <string name="app_logo">Raitha Varta app logo</string>
+    <string name="app_name">Raitha-Varta</string>
+    <string name="app_name_kannada">ರೈತ ವಾರ್ತೆ</string>
+    <string name="areca_nut">Areca Nut</string>
+    <string name="ask_expert">Ask Expert</string>
+    <string name="best_time">Best Time</string>
+    <string name="camera">Camera</string>
+    <string name="coconut">Coconut</string>
+    <string name="confidence">Confidence</string>
+    <string name="daily_tip">Daily Tip</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="district">District</string>
+    <string name="empty_saved">No saved tips yet. Save useful cards for offline access.</string>
+    <string name="english">English</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="extra_large">Extra Large</string>
+    <string name="gallery">Gallery</string>
+    <string name="good_morning_farmer">Good morning, farmer</string>
+    <string name="home">Home</string>
+    <string name="kannada">Kannada</string>
+    <string name="language">Language</string>
+    <string name="language_restart">Language preference saved. Restart app to apply fully.</string>
+    <string name="large">Large</string>
+    <string name="like">Like</string>
+    <string name="liked">Liked</string>
+    <string name="loading">Loading farming tips…</string>
+    <string name="normal">Normal</string>
+    <string name="offline">Offline</string>
+    <string name="paddy">Paddy</string>
+    <string name="possible_disease">Possible Disease</string>
+    <string name="prevention_tips">Prevention Tips</string>
+    <string name="save_offline">Save Offline</string>
+    <string name="saved">Saved</string>
+    <string name="saved_state">Saved</string>
+    <string name="settings">Settings</string>
+    <string name="share">Share</string>
+    <string name="soil_type">Soil Type</string>
+    <string name="story_problem">Problem: %1$s</string>
+    <string name="story_solution">Solution: %1$s</string>
+    <string name="success_stories">Success Stories</string>
+    <string name="suggested_action">Suggested Action</string>
+    <string name="tagline">Daily 1-Minute Farming Tips for Farmers</string>
+    <string name="text_size">Text Size</string>
+    <string name="tip_saved">Tip saved for offline use</string>
+    <string name="tips">Tips</string>
+    <string name="todays_tip">Today’s Tip</string>
+    <string name="tomato">Tomato</string>
+    <string name="upload_leaf_image">Upload Leaf Image</string>
+    <string name="weather_placeholder">Weather: 29°C, light wind, suitable for evening spray</string>
+    <style name="TextAppearance.Raitha.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:lineSpacingExtra">3dp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Raitha.Display" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Raitha.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Theme.RaithaVarta" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryContainer">@color/surface_variant</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/primary_green_dark</item>
+        <item name="android:navigationBarColor">@color/surface_light</item>
+    </style>
+    <style name="Theme.RaithaVarta.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

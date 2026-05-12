@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/surface_light"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <ImageView
+            android:id="@+id/cropImage"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="@drawable/bg_crop_image"
+            android:contentDescription="@string/daily_tip"
+            android:padding="44dp"
+            android:scaleType="centerInside" />
+
+        <TextView
+            android:id="@+id/cropName"
+            style="@style/TextAppearance.Raitha.Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:textColor="@color/primary_green" />
+
+        <TextView
+            android:id="@+id/pestName"
+            style="@style/TextAppearance.Raitha.BodyLarge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/error_red"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/actionTip"
+            style="@style/TextAppearance.Raitha.BodyLarge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:id="@+id/kannadaTip"
+            style="@style/TextAppearance.Raitha.BodyLarge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/text_secondary" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:columnCount="2">
+
+            <TextView android:id="@+id/bestTime" style="@style/TextAppearance.Raitha.BodyLarge" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:textColor="@color/text_primary" />
+            <TextView android:id="@+id/district" style="@style/TextAppearance.Raitha.BodyLarge" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:textColor="@color/text_primary" />
+            <TextView android:id="@+id/soilType" style="@style/TextAppearance.Raitha.BodyLarge" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:textColor="@color/text_primary" />
+            <ImageView android:id="@+id/weatherIcon" android:layout_width="40dp" android:layout_height="40dp" android:contentDescription="@string/weather_placeholder" android:src="@drawable/ic_weather_ok" />
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/likeButton" style="@style/Widget.Material3.Button.OutlinedButton.Icon" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="@string/like" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/saveButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_marginStart="8dp" android:layout_weight="1" android:text="@string/save_offline" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/shareButton" style="@style/Widget.Material3.Button.OutlinedButton.Icon" android:layout_width="0dp" android:layout_height="52dp" android:layout_marginStart="8dp" android:layout_weight="1" android:text="@string/share" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
