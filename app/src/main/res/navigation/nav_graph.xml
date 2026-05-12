@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.raithavarta.app.ui.home.HomeFragment"
+        android:label="@string/home">
+        <action
+            android:id="@+id/action_homeFragment_to_successStoriesFragment"
+            app:destination="@id/successStoriesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/successStoriesFragment"
+        android:name="com.raithavarta.app.ui.stories.SuccessStoriesFragment"
+        android:label="@string/success_stories" />
+    <fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.raithavarta.app.ui.tips.TipsFragment"
+        android:label="@string/tips" />
+    <fragment
+        android:id="@+id/askExpertFragment"
+        android:name="com.raithavarta.app.ui.ask.AskExpertFragment"
+        android:label="@string/ask_expert" />
+    <fragment
+        android:id="@+id/savedFragment"
+        android:name="com.raithavarta.app.ui.saved.SavedFragment"
+        android:label="@string/saved" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.raithavarta.app.ui.settings.SettingsFragment"
+        android:label="@string/settings" />
+</navigation>

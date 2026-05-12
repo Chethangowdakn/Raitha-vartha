@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/item_success_story.xml",
+        "source": "com.raithavarta.app-main-64:/layout/item_success_story.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_settings.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/activity_main.xml",
+        "source": "com.raithavarta.app-main-64:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/activity_splash.xml",
+        "source": "com.raithavarta.app-main-64:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_ask_expert.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_ask_expert.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_home.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_stories.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_stories.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_saved.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_saved.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/item_tip_card.xml",
+        "source": "com.raithavarta.app-main-64:/layout/item_tip_card.xml"
+    },
+    {
+        "merged": "com.raithavarta.app-mergeDebugResources-61:/layout/fragment_tips.xml",
+        "source": "com.raithavarta.app-main-64:/layout/fragment_tips.xml"
+    }
+]
